@@ -9171,9 +9171,9 @@ react-lifecycles-compat@^3.0.4:
   integrity sha512-fBASbA6LnOU9dOU2eW7aQ8xmYBSXUIWr+UmF9b1efZBazGNO+rcXT/icdKnYm2pTwcRylVUYwW7H1PHfLekVzA==
 
 react-lottie@^2.0.0:
-  version "2.5.7"
-  resolved "https://registry.yarnpkg.com/react-lottie/-/react-lottie-2.5.7.tgz#ab885a513049ef29cd00871573b21315165ded43"
-  integrity sha512-gGgSwqImZ8pheO3LqcBVlUOwaqFCL60EnErgQm4t+7/AEbUELe++OvM9yjEqn2H5R2beVKHw4CFxXtAEw8c5VA==
+  version "2.5.8"
+  resolved "https://registry.yarnpkg.com/react-lottie/-/react-lottie-2.5.8.tgz#811959df5ad9226b87b0cede1aca5bfc07c26327"
+  integrity sha512-jXedzGAg8qViKvfgNSOb8vUSsFJbXVBCQRSXMJOKxRm7fJcR4EAgaoCOhuiX6mCI7xqsmxOeovXb2EfFLmXeNA==
   dependencies:
     lottie-web "^5.12.2"
     prop-types "^15.8.1"
